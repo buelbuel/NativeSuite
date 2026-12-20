@@ -8,3 +8,4 @@
 - Keep READMEs focused on installation and use. Retain attribution and safety warnings.
 - The owner tests addons manually in the live Forever client. Do not add or maintain GitHub Actions, CI/CD workflows, automated test suites, regression tests, test harnesses or benchmarks. Do not make them release requirements. Use the TOC version for its tag. Package only installable directories from the release commit with `git archive --format=zip`. Include the parent and all four modules for NativeInterface.
 - Put new ZIPs in GitHub Releases or provide them directly. Never commit generated archives or binaries. Do not repair historical releases. Use the same addon ZIP for CurseForge; keep companion binaries separate.
+- Keep CurseForge summaries and descriptions in `curseforge/`, with user-provided artwork in `curseforge/logo/` and screenshots in `curseforge/gallery/`. Exclude all of these from installable ZIPs.
