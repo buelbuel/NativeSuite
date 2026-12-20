@@ -6,5 +6,5 @@
 - Update on relevant events. Coalesce bursts and limit per-frame work to visible interactions that require it.
 - Preserve secure handlers and protected attributes. Defer restricted changes until combat ends. Treat secret or unavailable values as unknown.
 - Keep READMEs focused on installation and use. Retain attribution and safety warnings.
-- Test each addon separately. Use the TOC version for its tag. Package only installable directories from the release commit with `git archive --format=zip`. Include the parent and all four modules for NativeInterface.
+- The owner tests addons manually in the live Forever client. Do not add or maintain GitHub Actions, CI/CD workflows, automated test suites, regression tests, test harnesses or benchmarks. Do not make them release requirements. Use the TOC version for its tag. Package only installable directories from the release commit with `git archive --format=zip`. Include the parent and all four modules for NativeInterface.
 - Put new ZIPs in GitHub Releases or provide them directly. Never commit generated archives or binaries. Do not repair historical releases. Use the same addon ZIP for CurseForge; keep companion binaries separate.
