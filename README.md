@@ -8,4 +8,4 @@ Independent addons for World of Warcraft: Forever.
 | [NativeEconomy](https://github.com/buelbuel/NativeEconomy) | Market prices, wealth, auctions, crafting | [Releases](https://github.com/buelbuel/NativeEconomy/releases) |
 | [NativeVersus](https://github.com/buelbuel/NativeVersus) | PvP awareness (in development) | [Releases](https://github.com/buelbuel/NativeVersus/releases) |
 
-Install each addon independently. NativeSuite is not an addon and is not required in-game.
+Install only the addons you use. NativeSuite has no files to install.

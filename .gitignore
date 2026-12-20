@@ -1,0 +1,4 @@
+*.zip
+*.exe
+dist/
+SHA256SUMS*
