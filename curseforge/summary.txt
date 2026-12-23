@@ -1,1 +1,1 @@
-Independent interface, economy and PvP addons for World of Warcraft: Forever.
+Independent WoW Forever addons for interface controls, personal economy and battlegrounds, each with Native and Modern appearances.
