@@ -7,11 +7,13 @@ Independent addons for World of Warcraft: Forever. The 2.0 development milestone
 | Product | Open settings | Scope |
 | --- | --- | --- |
 | [NativeSkin](https://github.com/buelbuel/NativeSkin/tree/milestone/nativesuite-2) | `/nskin` | Optional global choice, Micro Menu, Bag Bar, backpack, bags and bank |
-| [NativeInterface](https://github.com/buelbuel/NativeInterface/tree/milestone/nativesuite-2) | `/ni options` | Action Bars, Damage Meter, Minimap and Swing Timer |
+| [NativeInterface](https://github.com/buelbuel/NativeInterface/tree/milestone/nativesuite-2) | `/ni options` | Action Bars, Damage Meter, Minimap, Swing Timer and World Map |
 | [NativeEconomy](https://github.com/buelbuel/NativeEconomy/tree/milestone/nativesuite-2) | `/ne options` | Economy windows, charts and integrated controls |
 | [NativeVersus](https://github.com/buelbuel/NativeVersus/tree/milestone/nativesuite-2) | `/nv options` | Enemy roster, objectives and match history |
 
-These builds need [manual verification in Forever](https://github.com/buelbuel/NativeSkin/blob/milestone/nativesuite-2/docs/forever.md#manual-checks-in-forever). Copy only the installable addon folders to `Interface/AddOns`. Keep all five NativeInterface folders together.
+These builds need [manual verification in Forever](https://github.com/buelbuel/NativeSkin/blob/milestone/nativesuite-2/docs/forever.md#manual-checks-in-forever). Copy only the installable addon folders to `Interface/AddOns`. Keep all six NativeInterface folders together.
+
+**Release blocked pending live checks.** See the [stabilization audit](docs/stabilization-audit.md) for the action slot 145 comparison, opt-in World Map navigation and provider retry checks.
 
 ## Stable 1.4 downloads
 
