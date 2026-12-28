@@ -1,6 +1,10 @@
 # NativeSuite
 
-Independent addons for World of Warcraft: Forever. NativeSuite 1.4 coordinates the [Native and Modern appearances](docs/ui-style.md). Choose either under Settings → AddOns for each addon.
+Independent addons for World of Warcraft: Forever. The 2.0 development milestone adds [Native, Minimal and Modern](docs/ui-style.md) under **Settings → AddOns → NativeSuite**. Install [NativeSkin](https://github.com/buelbuel/NativeSkin) for one global choice via `/nskin`. Disable it and reload to restore each product’s own preference. See [architecture and ownership](docs/architecture.md).
+
+## Stable 1.4 downloads
+
+These earlier builds retain their original settings and appearance options. Use the coordinated development builds together for the new settings group.
 
 | Addon | Features | Download |
 | --- | --- | --- |

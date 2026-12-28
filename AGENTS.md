@@ -1,6 +1,7 @@
 # NativeSuite
 
-- Maintain NativeInterface, NativeEconomy and NativeVersus in separate repositories. Each owns its settings, dependencies, version and release. Keep this repository an index.
+- Coordinate NativeSkin, NativeInterface, NativeEconomy and NativeVersus as first-party products. Keep separate repositories, local renderers, settings, versions and releases. This repository owns the index, docs/architecture.md and docs/ui-style.md. Read both before suite changes.
+- Register product pages directly under NativeSuite. Change owned code directly. Preserve standalone choices, functional settings and optional NativeSkin use. No mandatory runtime, button-driven presets, adapters or pooled combat-row hooks.
 - Optimize for the current implementation only. No legacy compatibility, migration paths, historical release repair or preservation of obsolete code. Prefer clean changes and simple current builds.
 - Check Forever’s FrameXML and API documentation. Prefer Blizzard templates, settings controls and Edit Mode conventions.
 - Update on relevant events. Coalesce bursts and limit per-frame work to visible interactions that require it.
