@@ -18,6 +18,8 @@ Reduce decorative borders, keep readable contrast and preserve state feedback. U
 | Damage Meter | Blizzard window | Transparent header and background | Charcoal header and panel |
 | Minimap | Native-style rim on module shape | No rim | Dark edge |
 | Swing Timer | Resource bevel | Thin fill only | Flat track and colored fill |
+| Micro Menu and Bag Bar | Original surrounds | Borderless icons and subdued bag wells | Charcoal wells with thin edges |
+| Backpack, separate bags and bank | Original window art | Translucent borderless panel | Opaque charcoal panel and header with a thin edge |
 
 Meter header visibility, Edit Mode behavior, key text, timer direction and geometry remain separate choices. Combat rows and breakdown entries always use Blizzard rendering.
 

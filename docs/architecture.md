@@ -6,7 +6,7 @@ NativeSuite is the product index and canonical specification. Its repository has
 
 | Product | Responsibilities |
 | --- | --- |
-| NativeSkin | Optional account-wide theme selection, participant list and cosmetic treatment of unowned Blizzard artwork. |
+| NativeSkin | Optional account-wide theme selection, participant list and cosmetic treatment of the Blizzard Micro Menu, Bag Bar, inventory and bank window surrounds. |
 | NativeEconomy | Economy windows, charts, tabs, tooltip additions, auction integrations and the Combined Backpack launcher and docking. |
 | NativeVersus | Enemy roster, previews, composition, objectives, match history, unit bindings and range presentation. |
 | NativeInterface | Settings, enablement and visual choices for Action Bars, Damage Meter window, Minimap and Swing Timer. Each module requires its own parent only. |
