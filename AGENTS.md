@@ -1,11 +1,13 @@
 # NativeSuite
 
-- Maintain NativeInterface, NativeEconomy and NativeVersus in separate repositories. Each owns its settings, dependencies, version and release. Keep this repository an index.
-- Optimize for the current implementation only. No legacy compatibility, migration paths, historical release repair or preservation of obsolete code. Prefer clean changes and simple current builds.
-- Check Forever’s FrameXML and API documentation. Prefer Blizzard templates, settings controls and Edit Mode conventions.
-- Update on relevant events. Coalesce bursts and limit per-frame work to visible interactions that require it.
-- Preserve secure handlers and protected attributes. Defer restricted changes until combat ends. Treat secret or unavailable values as unknown.
-- Keep READMEs focused on installation and use. Retain attribution and safety warnings.
-- The owner tests addons manually in the live Forever client. Do not add or maintain GitHub Actions, CI/CD workflows, automated test suites, regression tests, test harnesses or benchmarks. Do not make them release requirements. Use the TOC version for its tag. Package only installable directories from the release commit with `git archive --format=zip`. Include the parent and all four modules for NativeInterface.
-- Put new ZIPs in GitHub Releases or provide them directly. Never commit generated archives or binaries. Do not repair historical releases. Use the same addon ZIP for CurseForge; keep companion binaries separate.
-- Keep CurseForge summaries and descriptions in `curseforge/`, with user-provided artwork in `curseforge/logo/` and screenshots in `curseforge/gallery/`. Exclude all of these from installable ZIPs.
+A feature should solve a concrete gameplay, usability or information problem.
+
+Visual consistency is desirable within our own interfaces, but it does not justify expanding into unrelated Blizzard systems.
+
+Do not turn every visible inconsistency into another development task.
+
+- Maintain the index, architecture, manual checks and visual reference here. Each product owns its own release, version, settings, appearance and runtime. No synchronized release requirement, shared addon, coordinated category, skin provider or global UI restyling.
+- Check Forever FrameXML and API documentation. Favor event-driven changes and bounded updates. Respect secret values, combat restrictions and secure handlers. Do not hook damage-meter rows or modify protected action buttons.
+- Preserve development snapshots, the recovered map, archived experiments and old releases. No forced updates, compatibility scaffolding or migration frameworks.
+- The owner verifies runtime behavior in Forever. Keep critical defects open until verified. Use source review, syntax checks and package inspection. No CI/CD, GitHub Actions, automated test suites, test harnesses or benchmarks.
+- Package each product separately from a verified commit using its TOC version and installable directories. No generated ZIPs or binaries in Git. Keep companion downloads separate. Retain attribution, safety warnings and user artwork. Do not merge or publish unverified work.
